@@ -26,6 +26,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
 - [Stash](https://github.com/stashapp/stash) — iOS / macOS 客户端
 - [ClashN](https://github.com/2dust/clashN) — Windows 平台 GUI
 - [FlClash](https://github.com/chen08209/FlClash) — 跨平台 Flutter 客户端
+- [RainClash](https://github.com/Hoxiee/RainClash) — 基于 FlClash 的跨平台 mihomo 客户端（Windows / macOS / Linux / Android）
 - [Clash.Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid) — Meta 的 Android 客户端
 
 ## 📖 中文教程与文档
