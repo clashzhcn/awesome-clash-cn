@@ -56,6 +56,7 @@ Inspired by [sindresorhus/awesome](https://github.com/sindresorhus/awesome)
 - [ruleset-geosite](https://github.com/MetaCubeX/meta-rules-dat) — MetaCubeX 维护的 geosite
 - [ruleset-geoip](https://github.com/MetaCubeX/meta-rules-dat) — MetaCubeX 维护的 geoip
 - [Acl4SSR](https://github.com/ACL4SSR/ACL4SSR) — 经典中文规则集
+- [clash-rules](https://github.com/justmysocks-guide/clash-rules) — Clash Verge Rev / Mihomo 路由规则集，AI 服务（ChatGPT/Claude/Gemini）分流规则，rule-providers 自动更新
 
 ## 🔄 订阅转换工具
 
